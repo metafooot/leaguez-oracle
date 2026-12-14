@@ -1,255 +1,46 @@
-[
-  {
-    "id": "401878746",
-    "homeTeam": "Arsenal",
-    "awayTeam": "AFC Bournemouth",
-    "kickoff": "2026-12-13T14:00Z",
-    "venue": "Emirates Stadium",
-    "status": "FINISHED",
-    "homeScore": 4,
-    "awayScore": 1,
-    "result": "HOME"
-  },
-  {
-    "id": "401878745",
-    "homeTeam": "Brighton & Hove Albion",
-    "awayTeam": "Everton",
-    "kickoff": "2026-12-13T14:00Z",
-    "venue": "American Express Stadium",
-    "status": "FINISHED",
-    "homeScore": 2,
-    "awayScore": 1,
-    "result": "HOME"
-  },
-  {
-    "id": "401878741",
-    "homeTeam": "Sunderland",
-    "awayTeam": "Nottingham Forest",
-    "kickoff": "2026-12-13T14:00Z",
-    "venue": "Stadium of Light",
-    "status": "FINISHED",
-    "homeScore": 2,
-    "awayScore": 2,
-    "result": "DRAW"
-  },
-  {
-    "id": "401879208",
-    "homeTeam": "Coventry City",
-    "awayTeam": "Aston Villa",
-    "kickoff": "2026-12-13T16:30Z",
-    "venue": "Coventry Building Society Arena",
-    "status": "LIVE",
-    "homeScore": 0,
-    "awayScore": 2,
-    "result": null
-  },
-  {
-    "id": "401879207",
-    "homeTeam": "Crystal Palace",
-    "awayTeam": "Manchester United",
-    "kickoff": "2026-12-13T19:00Z",
-    "venue": "Selhurst Park",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401879205",
-    "homeTeam": "Hull City",
-    "awayTeam": "Tottenham Hotspur",
-    "kickoff": "2026-12-14T20:00Z",
-    "venue": "The MKM Stadium",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401879203",
-    "homeTeam": "Brentford",
-    "awayTeam": "Newcastle United",
-    "kickoff": "2026-12-19T12:30Z",
-    "venue": "Gtech Community Stadium",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401878740",
-    "homeTeam": "AFC Bournemouth",
-    "awayTeam": "Coventry City",
-    "kickoff": "2026-12-19T15:00Z",
-    "venue": "Vitality Stadium",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401879201",
-    "homeTeam": "Leeds United",
-    "awayTeam": "Fulham",
-    "kickoff": "2026-12-19T15:00Z",
-    "venue": "Elland Road",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401879199",
-    "homeTeam": "Manchester City",
-    "awayTeam": "Hull City",
-    "kickoff": "2026-12-19T15:00Z",
-    "venue": "Etihad Stadium",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401879200",
-    "homeTeam": "Liverpool",
-    "awayTeam": "Tottenham Hotspur",
-    "kickoff": "2026-12-19T17:30Z",
-    "venue": "Anfield",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401878739",
-    "homeTeam": "Brighton & Hove Albion",
-    "awayTeam": "Ipswich Town",
-    "kickoff": "2026-12-20T14:00Z",
-    "venue": "American Express Stadium",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401879198",
-    "homeTeam": "Nottingham Forest",
-    "awayTeam": "Everton",
-    "kickoff": "2026-12-20T14:00Z",
-    "venue": "The City Ground",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401878738",
-    "homeTeam": "Sunderland",
-    "awayTeam": "Crystal Palace",
-    "kickoff": "2026-12-20T14:00Z",
-    "venue": "Stadium of Light",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401879204",
-    "homeTeam": "Arsenal",
-    "awayTeam": "Manchester United",
-    "kickoff": "2026-12-20T16:30Z",
-    "venue": "Emirates Stadium",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401879202",
-    "homeTeam": "Chelsea",
-    "awayTeam": "Aston Villa",
-    "kickoff": "2026-12-21T20:00Z",
-    "venue": "Stamford Bridge",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401878737",
-    "homeTeam": "Aston Villa",
-    "awayTeam": "Leeds United",
-    "kickoff": "2026-12-26T12:30Z",
-    "venue": "Villa Park",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401879197",
-    "homeTeam": "Everton",
-    "awayTeam": "Sunderland",
-    "kickoff": "2026-12-26T15:00Z",
-    "venue": "Hill Dickinson Stadium",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401878734",
-    "homeTeam": "Fulham",
-    "awayTeam": "Brighton & Hove Albion",
-    "kickoff": "2026-12-26T15:00Z",
-    "venue": "Craven Cottage",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401879196",
-    "homeTeam": "Ipswich Town",
-    "awayTeam": "Brentford",
-    "kickoff": "2026-12-26T15:00Z",
-    "venue": "Portman Road",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401878731",
-    "homeTeam": "Tottenham Hotspur",
-    "awayTeam": "AFC Bournemouth",
-    "kickoff": "2026-12-26T15:00Z",
-    "venue": "Tottenham Hotspur Stadium",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401878733",
-    "homeTeam": "Hull City",
-    "awayTeam": "Liverpool",
-    "kickoff": "2026-12-26T17:30Z",
-    "venue": "The MKM Stadium",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  },
-  {
-    "id": "401878732",
-    "homeTeam": "Newcastle United",
-    "awayTeam": "Manchester City",
-    "kickoff": "2026-12-26T20:00Z",
-    "venue": "St. James' Park",
-    "status": "SCHEDULED",
-    "homeScore": 0,
-    "awayScore": 0,
-    "result": null
-  }
-]
+{
+  "matches": [
+    {
+      "homeTeam": "Arsenal",
+      "awayTeam": "AFC Bournemouth",
+      "kickoff": "2026-12-13 14:00",
+      "venue": "Emirates Stadium",
+      "status": "FINISHED",
+      "score": "4-1"
+    },
+    {
+      "homeTeam": "Brighton & Hove Albion",
+      "awayTeam": "Everton",
+      "kickoff": "2026-12-13 14:00",
+      "venue": "American Express Stadium",
+      "status": "FINISHED",
+      "score": "2-1"
+    },
+    {
+      "homeTeam": "Sunderland",
+      "awayTeam": "Nottingham Forest",
+      "kickoff": "2026-12-13 14:00",
+      "venue": "Stadium of Light",
+      "status": "FINISHED",
+      "score": "2-2"
+    },
+    {
+      "homeTeam": "Coventry City",
+      "awayTeam": "Aston Villa",
+      "kickoff": "2026-12-13 16:30",
+      "venue": "Coventry Building Society Arena",
+      "status": "FINISHED",
+      "score": "0-6"
+    },
+    {
+      "homeTeam": "Crystal Palace",
+      "awayTeam": "Manchester United",
+      "kickoff": "2026-12-13 19:00",
+      "venue": "Selhurst Park",
+      "status": "FINISHED",
+      "score": "2-1"
+    }
+  ],
+  "updated": "2026-12-14T07:02:54.539572Z",
+  "source": "ESPN eng.1"
+}
